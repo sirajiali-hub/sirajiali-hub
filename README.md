@@ -1,6 +1,6 @@
 # Siraji Barre Ali
 
-**Investment & Macro Research Analyst | CIFA Candidate | Equity Valuation & Quantitative Forecasting (Python, ML)*
+**Investment & Macro Research Analyst | CIFA Candidate | Equity Valuation & Quantitative Forecasting (Python, ML)**
 
 Junior analyst and CIFA Intermediate candidate at Strathmore University based in Nairobi. I use Excel, Python and SQL to value companies, measure risk and turn financial data into clear reports, with a focus on Kenyan markets.
 
