@@ -1,11 +1,21 @@
-# Siraji Barre Ali
+### Economic and Financial Data Analyst | Forecasting food prices, fuel prices and inflation in Kenya | CIFA Candidate | Python (ML), SQL, Excel
 
-**Investment & Macro Research Analyst | CIFA Candidate | Equity Valuation & Quantitative Forecasting (Python, ML)**
-
-Junior analyst and CIFA Intermediate candidate at Strathmore University based in Nairobi. I use Excel, Python and SQL to value companies, measure risk and turn financial data into clear reports, with a focus on Kenyan markets.
+I'm a Nairobi based analyst and CIFA Intermediate candidate at Strathmore University. I build forecasting models and tools that turn public economic data into clear, tested answers about food, fuel, inflation and Kenyan markets. Every model is checked against real outcomes, and I report where it works and where it does not.
 
 siraajiali8@gmail.com
 
+## Kenya Economic Forecast Series
+
+| Project | What I found |
+|---|---|
+| [Inflation Nowcast vs CBK](https://github.com/sirajiali-hub/kenya-inflation-nowcast) | From December 2024 to November 2026, my nowcast was closer to the KNBS figure than the Central Bank of Kenya's projection in 15 of 24 months, with an average miss of 0.18 points against 0.25. Tested on months the model never saw; live test from December 2026 |
+| [Fuel Price Forecast Service](https://github.com/sirajiali-hub/kenya-fuel-forecast-api) | Forecasts EPRA pump prices each month. On 2025 and 2026 data it never trained on, diesel and petrol forecasts beat the no change guess by about 20%; kerosene does not yet. Runs live, retrains monthly with data checks, and grades itself against EPRA |
+| [SokoRadar](https://sokoradar-ke.streamlit.app) | Food price forecasts for Kenyan counties, warnings where prices may jump, alerts where poor rain and rising prices meet, and drought watch for arid counties. Farmers without smartphones get it by USSD and SMS in Kiswahili, English and Somali |
+
+
+
+
+## Finance and Risk
 ## Featured Projects
 
 | Project | What I found | Tools |
