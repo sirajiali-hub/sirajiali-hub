@@ -1,4 +1,4 @@
-### Economic and Financial Data Analyst | Ecomics modelling| CIFA Candidate | Python (ML), SQL, Excel
+### Economic and Financial Data Analyst | Economics modelling| CIFA Candidate | Python (ML), SQL, Excel
 
 I'm a Nairobi based analyst and CIFA Intermediate candidate at Strathmore University. I build forecasting models and tools that turn public economic data into clear, tested answers about food, fuel, inflation and Kenyan markets. Every model is checked against real outcomes, and I report where it works and where it does not.
 
